@@ -1,4 +1,4 @@
-name: Deploy homepage to GitHub Pages
+name: Deploy site preview to GitHub Pages
 
 on:
   push:
